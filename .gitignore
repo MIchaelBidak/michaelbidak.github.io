@@ -1,0 +1,3 @@
+# Working folders and system files that should never be published
+.claude/
+.DS_Store
