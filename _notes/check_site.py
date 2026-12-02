@@ -85,7 +85,7 @@ HIDDEN = {
     "_subject": "New inquiry from michaelbidak.com",
     "_captcha": "false",
     "_template": "table",
-    "_next": "https://michaelbidak.github.io/thanks.html",
+    "_next": "https://michaelbidak.com/thanks.html",
 }
 FIELDS = ["First Name", "Last Name", "email", "phone", "message"]
 forms_seen = 0

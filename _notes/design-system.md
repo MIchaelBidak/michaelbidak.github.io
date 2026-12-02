@@ -109,6 +109,15 @@ Menu, left to right: Hiring (Engineering, Engineering leadership, Go-to-market a
 operations), Candidates, the mark, Insights, Company (About Mike, How it works,
 Testimonials), then How it works and the Start a search button.
 
+## Domain
+
+- The file `CNAME` holds the site's address, `michaelbidak.com`. GitHub Pages reads it.
+  Deleting it sends the site back to `michaelbidak.github.io`.
+- The domain is registered at Squarespace, which also runs its DNS. It needs four A
+  records for `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153)
+  and a CNAME for `www` pointing at `michaelbidak.github.io`.
+- The form's thank-you redirect (`_next`) points at `https://michaelbidak.com/thanks.html`.
+
 ## Editing the site
 
 - The HTML files are the source of truth. There is no build step.
