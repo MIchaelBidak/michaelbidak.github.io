@@ -3,12 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Engineering Leadership Search | The Bidak Group | Human HeadHunter</title>
-  <meta name="description" content="Engineering leadership search with The Bidak Group: EMs, Directors, VPs of Engineering, CTOs, and founding engineers, including confidential replacement searches. Human-run, calibrated with your team, Austin-based and searching everywhere.">
+  <title>Engineering Leadership Search | The Bidak Group | Startup Headhunter</title>
+  <meta name="description" content="Engineering leadership searches for AI startups and research labs. First engineering managers, directors, VPs and CTOs, including confidential replacement searches, run by Mike Bidak.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Bidak Group">
+  <meta property="og:title" content="Engineering Leadership Search | The Bidak Group | Startup Headhunter">
+  <meta property="og:description" content="Engineering leadership searches for AI startups and research labs. First engineering managers, directors, VPs and CTOs, including confidential replacement searches, run by Mike Bidak.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Pontano+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,244 +21,220 @@
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="The Bidak Group, home">
-      <span class="logo-name">The Bidak Group</span>
-      <span class="logo-tag">Human HeadHunter</span>
-    </a>
-    <button class="nav-toggle" aria-expanded="false" aria-label="Open menu">
-      <span></span><span></span>
-    </button>
-    <nav class="main-nav" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <div class="nav-drop">
-        <button type="button" aria-expanded="false" aria-haspopup="true">Services</button>
-        <div class="nav-drop-menu">
-          <a href="engineering.html">Software Engineering Recruiting</a>
-          <a href="leadership.html" aria-current="page">Engineering Leadership Search</a>
-          <a href="candidates.html">For Candidates</a>
+    <a class="wordmark" href="index.html" aria-label="The Bidak Group, home">Bidak Group</a>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <div class="nav-group">
+        <div class="nav-drop">
+          <button class="nav-link" type="button" aria-expanded="false" aria-controls="menu-hiring">Hiring <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <div class="nav-menu" id="menu-hiring">
+            <a href="engineering.html"><span class="nav-menu-title">Engineering</span><span class="nav-menu-sub">The engineers who build the product</span></a>
+            <a href="leadership.html" aria-current="page"><span class="nav-menu-title">Engineering leadership</span><span class="nav-menu-sub">Managers, directors, VPs and CTOs</span></a>
+            <a href="gtm-operations.html"><span class="nav-menu-title">Go-to-market and operations</span><span class="nav-menu-sub">The people who sell it and run it</span></a>
+          </div>
+        </div>
+        <a class="nav-link" href="candidates.html">Candidates</a>
+      </div>
+      <a class="nav-mark" href="index.html" aria-hidden="true" tabindex="-1"><svg class="mark" viewBox="0 0 48 32" aria-hidden="true"><path d="M15 5H7v22h8M33 5h8v22h-8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="16" r="3.4" fill="#e7620f"/></svg></a>
+      <div class="nav-group">
+        <a class="nav-link" href="insights.html">Insights</a>
+        <div class="nav-drop">
+          <button class="nav-link" type="button" aria-expanded="false" aria-controls="menu-company">Company <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+          <div class="nav-menu" id="menu-company">
+            <a href="about.html"><span class="nav-menu-title">About Mike</span><span class="nav-menu-sub">Who you would be working with</span></a>
+            <a href="process.html"><span class="nav-menu-title">How it works</span><span class="nav-menu-sub">A search from first call to signed offer</span></a>
+            <a href="testimonials.html"><span class="nav-menu-title">Testimonials</span><span class="nav-menu-sub">Six people, in their own words</span></a>
+          </div>
         </div>
       </div>
-      <a href="process.html">How It Works</a>
-      <a href="testimonials.html">Testimonials</a>
-      <a href="insights.html">Insights</a>
-      <a href="getstarted.html">Get Started</a>
-      <a class="btn btn--outline" href="https://www.linkedin.com/in/michaelbidak/" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
+    <div class="header-actions">
+      <a class="nav-link" href="process.html">How it works</a>
+      <a class="btn btn--outline" href="getstarted.html">Start a search</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span></button>
   </div>
 </header>
 
 <main id="main">
-
-  <!-- ① HERO: emotional hook over photo, content bottom-left, tiny SEO H1 -->
-  <section class="band band--med theme-dark has-photo overlay-50 hero--pad-top" style="background-image:url('assets/stock-hero-leadership.jpg')">
-    <div class="band-inner" style="justify-content:flex-end">
-      <p class="hero-line">The wrong engineering leader costs you a year. The right one <span class="u-underline">changes everything</span>.</p>
-      <p class="mt-2" style="max-width:56ch">Leadership searches deserve more than a job post and a
-      prayer. I run them quietly, quickly, and honestly, calibrated to what your team actually
-      needs, not what the last job description said.</p>
-      <h1 class="eyebrow-h1 mt-2">Engineering Leadership Search with The Bidak Group</h1>
-      <p class="mt-2"><a class="btn" href="getstarted.html">Book an intro call</a></p>
+  <section class="hero hero--page">
+    <canvas class="hero-canvas" data-visual="sphere" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="hero-copy">
+        <p class="kicker">Engineering leadership search</p>
+        <h1>The wrong engineering leader costs you a year.</h1>
+        <p class="lede">The right one changes the team. I run leadership searches quietly and quickly, calibrated to what your team needs now and not to what the last job description said.</p>
+        <div class="btn-row">
+          <a class="btn" href="getstarted.html">Book an intro call</a>
+          <a class="btn btn--outline" href="process.html">How it works</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ② EMPATHY: the pain, second person, with the two-word punch -->
-  <section class="band band--med theme-white">
-    <div class="band-inner narrow stack-center reveal">
+  <!-- THE PROBLEM -->
+  <section class="section">
+    <div class="container two-up">
       <h2>Everyone interviews well for an hour.</h2>
-      <p>The hard truth about leadership hiring is that interviews reward polish, and the job
-      rewards substance. The candidate with the smoothest story about scaling teams isn&rsquo;t
-      always the one who can do it, and the difference never shows up in a panel. It shows up
-      two quarters later, in slipped roadmaps and quiet resignations.</p>
-      <p>That&rsquo;s what makes a leadership mis&#8209;hire so expensive. It&rsquo;s slow to see,
-      awkward to name, and painful to unwind. By the time everyone agrees there&rsquo;s a
-      problem, you&rsquo;ve lost a year you don&rsquo;t get back. With more track record to check and
-      more references to call, you&rsquo;d hope picking the right leader would be the easy part.</p>
-      <p><strong>It rarely works out that way.</strong></p>
-      <p>The leaders you actually want aren&rsquo;t applying to anything. They&rsquo;re heads&#8209;down
-      running teams, and they take exactly one kind of call: from a person they trust. My job is to be
-      that person, for them and for you.</p>
+      <div class="prose">
+        <p>Interviews reward polish, and the job rewards substance. The candidate with the smoothest story about scaling teams isn&rsquo;t always the one who can do it, and the difference never shows up in a panel. It shows up two quarters later, in slipped roadmaps and quiet resignations.</p>
+        <p>That is what makes a leadership mis&#8209;hire so expensive. It is slow to see, awkward to name and painful to unwind. By the time everyone agrees there is a problem, you have lost a year you don&rsquo;t get back.</p>
+        <p>The leaders you want aren&rsquo;t applying to anything. They are running teams, and they take one kind of call: from a person they trust. My job is to be that person, for them and for you.</p>
+      </div>
     </div>
   </section>
 
-  <!-- ③ AREAS: marker-highlight H2 + concrete search types, photo right -->
-  <section class="band band--med theme-white">
-    <div class="band-inner">
-      <div class="split split--text-wide">
-        <div class="reveal">
-          <h2><span class="u-marker">Leadership searches I run</span></h2>
-          <p class="mt-2">From a team&rsquo;s first engineering manager to the CTO seat, I&rsquo;ve
-          run searches for startups that had never hired a manager and for enterprises replacing one
-          very quietly. Every search starts the same way: figuring out what this team, at this stage,
-          actually needs from its leader.</p>
-          <ul class="pipe-list">
-            <li>Engineering Managers <span class="pipe">|</span> <strong>your team&rsquo;s first, or their fifth</strong></li>
-            <li>Directors &amp; VPs of Engineering <span class="pipe">|</span> <strong>org builders and rebuilders</strong></li>
-            <li>CTOs <span class="pipe">|</span> <strong>seed stage through scale</strong></li>
-            <li>Founding Engineers <span class="pipe">|</span> <strong>the hire who sets the bar</strong></li>
-            <li>Confidential replacement searches <span class="pipe">|</span> <strong>handled quietly, start to finish</strong></li>
-          </ul>
-          <p>If the search is sensitive, it stays that way. No job posts, no announcement, no rumor
-          mill, just direct, discreet conversations with leaders who fit.</p>
+  <!-- WHAT I SEARCH FOR -->
+  <section class="section section--flush-top">
+    <div class="container">
+      <hr class="rule">
+      <div class="two-up gap-lg">
+        <div>
+          <h2>Leadership searches I run</h2>
+          <p>From a team&rsquo;s first engineering manager to the CTO seat. Every search starts the same way: working out what this team, at this stage, needs from its leader.</p>
+          <p>If the search is sensitive, it stays that way. No job posts, no announcement, no rumor mill. Direct, discreet conversations with leaders who fit.</p>
         </div>
-        <div class="reveal">
-          <img src="assets/stock-circle-leadership.jpg" alt="An engineering leader talking a team through a decision at a conference table">
+        <ul class="rows">
+          <li><span class="row-title">Engineering managers</span><span class="row-note">Your team&rsquo;s first, or their fifth</span></li>
+          <li><span class="row-title">Directors and VPs of Engineering</span><span class="row-note">Org builders and rebuilders</span></li>
+          <li><span class="row-title">CTOs</span><span class="row-note">Seed stage through scale</span></li>
+          <li><span class="row-title">Founding engineers</span><span class="row-note">The hire who sets the bar</span></li>
+          <li><span class="row-title">Confidential replacements</span><span class="row-note">Handled quietly, start to finish</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET MIKE -->
+  <section class="section section--flush-top">
+    <div class="container">
+      <hr class="rule">
+      <div class="meet gap-lg">
+        <div class="photo photo--wide"><img src="assets/mike-camera.webp" alt="Mike Bidak, professional portrait" width="1500" height="791" loading="lazy"></div>
+        <div>
+          <h2>Meet Mike Bidak</h2>
+          <p>I came to recruiting through a psychology degree, and it shows. I&rsquo;ve recruited in&#8209;house and at agencies, and both sides taught me the same lesson: leadership hires rarely fail on skills. They fail on fit, motivation and trust. Reading people honestly is the job.</p>
+          <p>One thing I&rsquo;ll say plainly: I&rsquo;m not an engineer. I calibrate the technical bar with your best engineers, and it&rsquo;s yours, not mine. What I bring is hundreds of real conversations with engineering leaders and a good ear for the difference between a great interview and a great leader.</p>
+          <a class="text-link" href="about.html">More about Mike</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ④ MEET MIKE: 2-col mirrored, photo left -->
-  <section class="band band--med theme-cream">
-    <div class="band-inner">
-      <div class="split">
-        <div class="reveal">
-          <img src="assets/mike-camera.webp" alt="Mike Bidak, professional portrait">
-        </div>
-        <div class="reveal">
-          <h3>Meet <span class="u-name-underline">Mike Bidak</span>, the human behind the search</h3>
-          <p class="mt-2">I came to recruiting through a Psychology degree, and it shows. I&rsquo;ve
-          recruited in&#8209;house and at agencies, and both sides taught me the same lesson:
-          leadership hires don&rsquo;t fail on skills. They fail on fit, motivation, and trust.
-          Those are human questions, and reading people honestly is the whole job.</p>
-          <p>One thing I&rsquo;ll say plainly: I&rsquo;m not an engineer. So I calibrate the technical
-          bar with your best engineers, and it&rsquo;s yours, not mine. What I bring is the part no
-          tool can: hundreds of real conversations with engineering leaders, and a good ear for the
-          difference between a great interview and a great leader.</p>
-          <p class="mt-2"><a href="about.html">More about Mike &rarr;</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ⑤ HOW IT WORKS: 3-step accordion, first open, photo right with offset frame -->
-  <section class="band band--med theme-white">
-    <div class="band-inner">
-      <div class="split split--text-wide">
-        <div class="reveal">
+  <!-- HOW IT WORKS -->
+  <section class="section section--flush-top">
+    <div class="container">
+      <hr class="rule">
+      <div class="two-up gap-lg">
+        <div>
           <h2>How it works</h2>
-          <div class="accordion mt-2">
-            <div class="acc-item open">
-              <button class="acc-btn" type="button" aria-expanded="true" aria-controls="acc-step-1">
-                Step 1: The 15&#8209;minute intro call
-                <span class="acc-icon" aria-hidden="true">&minus;</span>
-              </button>
-              <div class="acc-panel" id="acc-step-1">
-                <div class="acc-panel-inner">
-                  <p>We talk about the seat you need filled and, if there was one, the person
-                  who just left it. No pitch, no deck. If I&rsquo;m not the right recruiter for this
-                  search, I&rsquo;ll say so and point you to someone who is.</p>
-                </div>
-              </div>
-            </div>
-            <div class="acc-item">
-              <button class="acc-btn" type="button" aria-expanded="false" aria-controls="acc-step-2">
-                Step 2: Calibration &amp; search
-                <span class="acc-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="acc-panel" id="acc-step-2">
-                <div class="acc-panel-inner">
-                  <p>We define what great actually looks like for this role, with you, your
-                  senior engineers, and your founders or board if they&rsquo;re in the loop. Then I go
-                  find it: quiet, direct outreach to leaders who aren&rsquo;t on the market, because
-                  the best ones never are.</p>
-                </div>
-              </div>
-            </div>
-            <div class="acc-item">
-              <button class="acc-btn" type="button" aria-expanded="false" aria-controls="acc-step-3">
-                Step 3: Shortlist to signed offer
-                <span class="acc-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="acc-panel" id="acc-step-3">
-                <div class="acc-panel-inner">
-                  <p>You get a short list of leaders I&rsquo;d stake my name on: pre&#8209;vetted,
-                  actually interested, and briefed honestly on your team. I handle scheduling,
-                  references, and the offer conversation until the ink is dry. And I check in long
-                  after it is.</p>
-                </div>
-              </div>
-            </div>
+          <p class="lede">The same three steps as any search, with more care at each one.</p>
+          <div class="btn-row">
+            <a class="btn btn--outline" href="process.html">See the full process <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
           </div>
         </div>
-        <div class="reveal">
-          <div class="offset-frame">
-            <img src="assets/mike-desk.webp" alt="Mike Bidak leaning back at his desk between candidate calls">
-          </div>
-        </div>
+        <ol class="steps">
+          <li>
+            <div>
+              <h3>The 15&#8209;minute intro call</h3>
+              <p>We talk about the seat you need filled and, if there was one, the person who just left it. No pitch, no deck. If I&rsquo;m not the right recruiter for this search, I&rsquo;ll say so and point you to someone who is.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Calibration and search</h3>
+              <p>We define what great looks like for this role with you, your senior engineers, and your founders or board if they are in the loop. Then I go find it through quiet, direct outreach to leaders who are not on the market.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Shortlist to signed offer</h3>
+              <p>You get a short list of leaders I&rsquo;d stake my name on: vetted, interested, and briefed honestly on your team. I handle scheduling, references and the offer conversation until the ink is dry, and I check in long after it is.</p>
+            </div>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
 
-  <!-- ⑥ CTA band -->
-  <section class="band band--short theme-cream">
-    <div class="band-inner stack-center reveal">
-      <h2>Let&rsquo;s get this seat right.</h2>
-      <p>Fifteen minutes is enough to tell whether I can help. Tell me about the role through the
-      form, or email me directly at <a href="mailto:Michael@Bidakgroup.com">Michael@Bidakgroup.com</a>.
-      Either way, a human replies within the day.</p>
-      <a class="btn" href="getstarted.html">Get Started</a>
+  <!-- CALL TO ACTION -->
+  <section class="container">
+    <div class="cta-card">
+      <canvas data-visual="wave" aria-hidden="true"></canvas>
+      <div class="cta-copy">
+        <svg class="mark" viewBox="0 0 48 32" aria-hidden="true"><path d="M15 5H7v22h8M33 5h8v22h-8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="16" r="3.4" fill="#e7620f"/></svg>
+        <h2>Let&rsquo;s get this seat right.</h2>
+        <p>Fifteen minutes is enough to tell whether I can help. Tell me about the role through the form or email me directly. Either way, you&rsquo;ll hear back within the day.</p>
+        <div class="btn-row">
+          <a class="btn" href="getstarted.html">Start a search</a>
+          <a class="btn btn--outline" href="mailto:Michael@Bidakgroup.com">Email Mike</a>
+        </div>
+      </div>
     </div>
   </section>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="band-inner">
-      <hr>
-      <div class="foot-trust">
-        <h3>Kind words from people at:</h3>
-        <div class="foot-wordmarks">
-          <a href="testimonials.html">Microsoft</a>
-          <a href="testimonials.html">AWS</a>
-          <a href="testimonials.html">Splunk</a>
-          <a href="testimonials.html">Cruise</a>
-          <a href="testimonials.html">StellarFi</a>
-          <a href="testimonials.html">Entanglement</a>
-        </div>
-      </div>
-      <hr>
-      <div class="foot-cols">
-        <div></div>
-        <div class="foot-col">
-          <p class="big">Stay in touch.</p>
-          <div class="social-row">
-            <a href="https://www.linkedin.com/in/michaelbidak/" target="_blank" rel="noopener" aria-label="Mike Bidak on LinkedIn">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.2h.05c.53-1 1.83-2.2 3.77-2.2 4.03 0 4.78 2.65 4.78 6.1V24h-4v-8.5c0-2.03-.04-4.64-2.83-4.64-2.83 0-3.27 2.2-3.27 4.5V24H8V8z"/></svg>
-            </a>
-            <a href="https://twitter.com/MichaelBidak" target="_blank" rel="noopener" aria-label="Mike Bidak on Twitter">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.46l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></svg>
-            </a>
-            <a href="mailto:Michael@Bidakgroup.com" aria-label="Email Mike Bidak">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm10 8.6L3.4 6h17.2L12 12.6zM3 8.24V18h18V8.24l-9 6.9-9-6.9z"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="foot-col">
-          <p class="big">Questions?</p>
-          <p><a href="getstarted.html">Contact me</a></p>
-          <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="testimonials.html">Testimonials</a></li>
-            <li><a href="process.html">How It Works</a></li>
-            <li><a href="engineering.html">Software Engineering Recruiting</a></li>
-            <li><a href="leadership.html">Engineering Leadership Search</a></li>
-            <li><a href="candidates.html">For Candidates</a></li>
-          </ul>
-        </div>
-        <div class="foot-col">
-          <address>
-            <strong>The Bidak Group</strong><br>
-            Austin, Texas<br>
-            <a href="mailto:Michael@Bidakgroup.com">Michael@Bidakgroup.com</a><br>
-            <a href="https://www.linkedin.com/in/michaelbidak/" target="_blank" rel="noopener">Connect on LinkedIn.</a>
-          </address>
-        </div>
-      </div>
-      <p class="foot-legal">&copy; 2026 The Bidak Group &middot; Human HeadHunter &middot; Built by a human. Zero AI-written InMails.</p>
-    </div>
-  </footer>
-
 </main>
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="footer-side">
+    <div class="footer-brand">
+      <a class="wordmark" href="index.html" aria-label="The Bidak Group, home">Bidak Group</a>
+      <p>Austin, Texas<br><a href="mailto:Michael@Bidakgroup.com">Michael@Bidakgroup.com</a></p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h2>Hiring</h2>
+        <ul>
+          <li><a href="engineering.html">Engineering</a></li>
+          <li><a href="leadership.html" aria-current="page">Engineering leadership</a></li>
+          <li><a href="gtm-operations.html">GTM and operations</a></li>
+          <li><a href="process.html">How it works</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Candidates</h2>
+        <ul>
+          <li><a href="candidates.html">For candidates</a></li>
+          <li><a href="getstarted.html">Say hello</a></li>
+        </ul>
+      </div>
+    </div>
+    </div>
+    <a class="footer-mark" href="index.html" aria-hidden="true" tabindex="-1"><svg class="mark" viewBox="0 0 48 32" aria-hidden="true"><path d="M15 5H7v22h8M33 5h8v22h-8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="16" r="3.4" fill="#e7620f"/></svg></a>
+    <div class="footer-side footer-side--end">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h2>Insights</h2>
+        <ul>
+          <li><a href="insights.html">All insights</a></li>
+          <li><a href="insights-call-a-headhunter.html">When to call a headhunter</a></li>
+          <li><a href="insights-human-headhunter.html">What a headhunter does</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="getstarted.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/michaelbidak/" aria-label="Mike Bidak on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a href="https://twitter.com/MichaelBidak" aria-label="Mike Bidak on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    </div>
+    </div>
+  </div>
+  <div class="footer-base">
+    <p>&copy; 2026 The Bidak Group. All rights reserved.</p>
+    <ul>
+      <li><a href="mailto:Michael@Bidakgroup.com">Michael@Bidakgroup.com</a></li>
+      <li><a href="https://www.linkedin.com/in/michaelbidak/">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+
 <script src="site.js" defer></script>
+<script src="visuals.js" defer></script>
 </body>
 </html>
