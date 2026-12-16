@@ -26,7 +26,8 @@ rewritten words.
 
 - No new clients, placements, numbers or logos. Nothing gets claimed that Mike has
   not said himself.
-- No light theme, no build step, no framework. Plain HTML, one CSS file, two JS files.
+- No light theme, no build step, no framework. Plain HTML, one CSS file, four JS files
+  of our own plus one small library in `vendor/` (smooth scrolling).
 
 ## Anti-goals (would make it a failure even if it "works")
 
@@ -86,8 +87,52 @@ Chosen: 2. It keeps every existing URL working and gives the words room to chang
   The roles the home hero names come from its `data-labels` attribute.
 - Canvases pause when off screen and draw a single still frame when the visitor has
   reduced motion turned on.
+- `field` is no longer used by any page: the home page draws its own scene (see Scroll).
 - Real photos of Mike and his family appear only where a person matters: the
   "Meet Mike" blocks and the About page.
+
+## Scroll (added December 2026)
+
+The home page has one moment the scroll performs, and every other page gets quiet
+support. Owner asked for scrolling with more life; this is it.
+
+**The journey (home page only).** The old hero, the intro and the four "what I hire
+for" bands are now one tall section, `.journey` in `index.html`, whose single screen
+stays pinned while the visitor scrolls through it (about seven screens of scrolling).
+`journey.js` draws one field of points on a canvas and reshapes it chapter by chapter:
+
+| Chapter | Picture | Words |
+|---|---|---|
+| 0 | the field, with small brackets naming a role | Startup headhunter |
+| 1 | the field gathers into the `[ • ]` mark, labeled First call, Signed offer, The hire | Now taking new searches |
+| 2 | a board of chips that tilts up to face you | Engineering |
+| 3 | a turning globe | Engineering leadership |
+| 4 | a burst, everything flying outward | Go-to-market and operations |
+| 5 | a loose cloud, brackets find one point | For candidates |
+
+- The words live in `index.html` inside each `.chapter`, like any other copy.
+- The timing lives at the top of `journey.js`: `ARRIVE` (where each picture is fully
+  formed) and `LEAVE` (where it starts to go), as fractions of the scroll through the
+  section. The stage height is `.js .journey` in `styles.css` (720svh, 680svh on phones).
+- The role names in chapter 0 come from the canvas's `data-labels`, as before.
+- A small readout at the bottom left shows the chapter and a progress bar.
+- Tabbing to a link inside the scene scrolls to that chapter.
+- Without JavaScript the chapters stack as ordinary sections.
+
+**Every page (`scroll.js`).**
+- Smooth scrolling with Lenis (`vendor/lenis.min.js`, MIT license in `vendor/`).
+- Blocks below the first screen rise in the first time they come into view. Only
+  blocks the visitor has not seen yet are hidden, so nothing on screen ever flashes.
+- Page headers drift and fade as they scroll away.
+- Numbered steps fill the rule under each step with orange as you read down.
+- Each page's `<head>` has a one-line script that adds the `js` class. If `scroll.js`
+  fails to load, that class is removed again so nothing stays hidden.
+
+**Reduced motion.** Smooth scrolling, entrances and drifting stop. The home scene still
+changes with the scrollbar (the visitor is driving it) but nothing moves on its own.
+
+**Checking a change.** Scroll the home page top to bottom on a laptop and a phone, and
+look at each chapter and the moments between them, not only the top of the page.
 
 ## Pages
 

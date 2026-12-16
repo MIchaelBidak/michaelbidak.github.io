@@ -397,23 +397,6 @@ strong { font-weight: 500; color: var(--text); }
 }
 .hero-copy { position: relative; z-index: 2; }
 
-/* Home: centered headline over the field */
-.hero--home {
-  min-height: clamp(620px, 52vw, 760px);
-  padding-bottom: clamp(300px, 30vw, 420px);
-  text-align: center;
-}
-.hero--home h1 { font-size: clamp(2.625rem, 6.1vw, 4.5rem); line-height: 1.08; }
-.hero--home .lede { max-width: 36em; margin: 18px auto 0; }
-.hero--home::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 120px;
-  background: linear-gradient(to bottom, rgba(10, 10, 10, 0), var(--bg));
-  pointer-events: none;
-}
-
 /* Inner pages: left-aligned headline, optional visual on the right */
 .hero--page { padding-bottom: clamp(64px, 8vw, 112px); border-bottom: 1px solid var(--line); }
 .hero--page .hero-copy { max-width: 620px; }
@@ -470,52 +453,6 @@ strong { font-weight: 500; color: var(--text); }
     from { opacity: 0; transform: translateY(14px); }
     to { opacity: 1; transform: none; }
   }
-}
-
-/* ---------- Intro block under the home hero ---------- */
-.intro { position: relative; z-index: 2; margin-top: -56px; text-align: center; }
-.intro h2 { font-size: clamp(1.75rem, 3vw, 2.3125rem); line-height: 1.19; letter-spacing: -.009em; }
-.intro p { max-width: 34em; margin: 16px auto 0; }
-.intro .btn-row { margin-top: 26px; }
-
-/* ---------- Feature bands: visual on the left, words on the right ---------- */
-.feature {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: clamp(560px, 50vw, 740px);
-  overflow: hidden;
-}
-.feature-canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
-  mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent);
-}
-.feature::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to left, rgba(10, 10, 10, .94) 0, rgba(10, 10, 10, .82) 26%, rgba(10, 10, 10, 0) 58%);
-  pointer-events: none;
-}
-.feature .container { position: relative; z-index: 2; display: flex; justify-content: flex-end; }
-.feature-text { width: min(400px, 100%); padding-block: 48px; }
-.feature-text h2 { margin-top: 30px; font-size: clamp(1.625rem, 3vw, 2.3125rem); line-height: 1.19; letter-spacing: -.009em; }
-.feature-text p { margin-top: 20px; }
-.feature-text .btn-row { margin-top: 30px; }
-.feature--warm { background: radial-gradient(90% 80% at 34% 50%, rgba(231, 98, 15, .06), transparent 70%); }
-
-@media (max-width: 860px) {
-  .feature { display: block; min-height: 0; }
-  .feature-canvas { position: relative; display: block; height: 300px; }
-  .feature::after { display: none; }
-  .feature .container { display: block; }
-  .feature-text { width: 100%; padding-block: 8px 64px; }
-  .feature-text h2 { margin-top: 22px; }
 }
 
 /* ---------- Name row ("kind words from people at") ---------- */
@@ -917,8 +854,156 @@ a.option-card:hover .option-foot { text-decoration-color: var(--accent); }
 .gap-md { margin-top: clamp(32px, 4vw, 56px); }
 .gap-lg { margin-top: clamp(48px, 6vw, 88px); }
 
+/* ---------- The journey (home): one pinned scene the scroll plays ---------- */
+/* Without scripts the chapters stack like ordinary sections. */
+.journey { position: relative; }
+.journey-canvas, .journey-shade, .journey-hud, .journey-cue { display: none; }
+.chapter { padding-block: calc(var(--section-y) * .6); }
+.chapter--hero { padding-top: calc(var(--header-h) + clamp(48px, 7.5vw, 104px)); }
+.chapter--top { text-align: center; }
+.chapter--top .chapter-inner { max-width: 44em; margin-inline: auto; }
+.chapter--top .btn-row { justify-content: center; }
+.chapter--hero h1 { font-size: clamp(2.625rem, 6.1vw, 4.5rem); line-height: 1.08; }
+.chapter--hero .lede { max-width: 36em; margin: 18px auto 0; }
+.chapter--top h2 { font-size: clamp(1.75rem, 3vw, 2.3125rem); line-height: 1.19; letter-spacing: -.009em; }
+.chapter--top h2 + p { max-width: 34em; margin: 16px auto 0; }
+.chapter--top .btn-row { margin-top: 26px; }
+.chapter--side .container { display: flex; justify-content: flex-end; }
+.chapter--side .chapter-inner { width: min(400px, 100%); }
+.chapter--side h2 { margin-top: 30px; font-size: clamp(1.625rem, 3vw, 2.3125rem); line-height: 1.19; letter-spacing: -.009em; }
+.chapter--side h2 + p { margin-top: 20px; }
+.chapter--side .btn-row { margin-top: 30px; }
+
+/* With scripts: a tall section whose one screen stays pinned while you scroll through it. */
+.js .journey { height: 720vh; height: 720svh; }
+.js .journey-pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.js .journey-canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.js .journey-pin::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 18vh;
+  background: linear-gradient(to bottom, rgba(10, 10, 10, 0), var(--bg));
+  pointer-events: none;
+}
+.js .journey-shade {
+  display: block;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: linear-gradient(to left, rgba(10, 10, 10, .94) 0, rgba(10, 10, 10, .8) 24%, rgba(10, 10, 10, 0) 54%);
+  pointer-events: none;
+}
+.js .chapter { position: absolute; inset: 0; z-index: 2; display: flex; padding: 0; pointer-events: none; }
+.js .chapter > .container { width: 100%; }
+.js .chapter--top { align-items: flex-start; padding-top: calc(var(--header-h) + clamp(40px, 6.5vw, 96px)); }
+.js .chapter--side { align-items: center; }
+.js .chapter-inner { opacity: 0; will-change: opacity, transform; }
+.js .chapter--hero .chapter-inner { opacity: 1; }
+.js .chapter.is-active .chapter-inner { pointer-events: auto; }
+
+/* the readout: which chapter you are in, and how far through the scene */
+.js .journey-hud {
+  display: flex;
+  position: absolute;
+  z-index: 3;
+  left: max(var(--gutter), calc((100vw - var(--max-w)) / 2 + var(--gutter)));
+  bottom: clamp(22px, 3.4vw, 44px);
+  align-items: center;
+  gap: 16px;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+.journey-count b { font-weight: 500; color: var(--text); }
+.journey-name { min-width: 15ch; color: var(--muted); }
+.journey-bar { position: relative; width: 120px; height: 1px; background: var(--line-strong); }
+.journey-bar i { position: absolute; inset: 0; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+
+/* a small nudge at the bottom of the first screen */
+.js .journey-cue {
+  display: flex;
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: clamp(22px, 3.4vw, 44px);
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transform: translateX(-50%);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .2em;
+  margin-right: -.2em;
+  text-transform: uppercase;
+  color: var(--dim);
+  pointer-events: none;
+}
+.journey-cue i { position: relative; display: block; width: 1px; height: 34px; overflow: hidden; background: var(--line); }
+.journey-cue i::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -40%;
+  width: 1px;
+  height: 40%;
+  background: var(--text);
+  animation: cue 2.2s cubic-bezier(.65, 0, .35, 1) infinite;
+}
+@keyframes cue { to { top: 100%; } }
+
+@media (max-width: 760px) {
+  .js .journey { height: 680vh; height: 680svh; }
+  .js .chapter--top { padding-top: calc(var(--header-h) + 36px); }
+  .js .chapter--side { align-items: flex-end; padding-bottom: 76px; }
+  .js .journey-shade { background: linear-gradient(to top, rgba(10, 10, 10, .97) 0, rgba(10, 10, 10, .88) 36%, rgba(10, 10, 10, 0) 60%); }
+  .js .journey-cue { display: none; }
+  .journey-bar { width: 72px; }
+  .chapter--side h2 { margin-top: 18px; }
+  .chapter--side h2 + p { margin-top: 14px; }
+  .chapter--side .btn-row { margin-top: 22px; }
+}
+
+/* ---------- Blocks rise in as they first come into view (scroll.js) ---------- */
+/* scroll.js only marks blocks that are still below the window, so nothing on screen ever hides */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition: opacity .9s cubic-bezier(.16, 1, .3, 1), transform .9s cubic-bezier(.16, 1, .3, 1);
+  transition-delay: calc(var(--i, 0) * 80ms);
+}
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+
+/* ---------- Numbered steps: the rule under each step fills as you read down ---------- */
+.steps--drawn > li { position: relative; }
+.steps--drawn > li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: var(--accent);
+  transform: scaleX(var(--k, 0));
+  transform-origin: left;
+}
+.steps--drawn > li::before { color: var(--dim); transition: color .4s; }
+.steps--drawn > li.is-lit::before { color: var(--accent); }
+
+/* ---------- Smooth scrolling (from the Lenis stylesheet) ---------- */
+html.lenis, html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
 /* ---------- Motion preferences ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .js [data-reveal] { opacity: 1; transform: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
